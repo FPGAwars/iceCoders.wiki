@@ -7,6 +7,7 @@
   * [Quick Downloads](#quick-download) 
 * [Binary Encoders](#binary-encoders)  
   * [Encoder 2-1](#encoder-2-1)  
+    * [Standard Encoder 2-1](#standard-encoder-2-1)  
 
 -------
 
