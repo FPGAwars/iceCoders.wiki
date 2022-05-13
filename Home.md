@@ -35,7 +35,11 @@ TODO...
 
 ### Standard Encoder 2-1
 
+TODO
 
+#### Example 1: Encoder-2-1 with buttons and LEDs
+
+TODO
 
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
