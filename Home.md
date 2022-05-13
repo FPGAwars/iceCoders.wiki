@@ -27,7 +27,13 @@ Find **information about collections** and **how to install** them on this link:
 
 TODO...
 
-The main multiplexers are **2-to-1**, **4-to-1** and **8-to-1**. There are different flavours for all of them: Standard, Bus input and N-bits channel
+## Encoder 2-1
+
+TODO...
+
+### Standard Encoder 2-1
+
+
 
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
