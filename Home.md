@@ -4,6 +4,10 @@
 
 * [Introduction](#introduction) 
 
+-------
+
+# Introduction
+
 In this collection you will find **Encoders and Decoders**. Use these blocks in your digital circuits for opensource FPGAs created with [icestudio](https://icestudio.io/). All the components of this collection are **combinational**
 
 TODO: Image with diferent blocks
