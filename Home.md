@@ -10,7 +10,7 @@
 
 # Introduction
 
-In this collection you will find **Encoders and Decoders**. Use these blocks in your digital circuits for opensource FPGAs created with [icestudio](https://icestudio.io/). All the components of this collection are **combinational**
+In this collection you will find **Binary Encoders and Decoders**. Use these blocks in your digital circuits for opensource FPGAs created with [icestudio](https://icestudio.io/). All the components of this collection are **combinational**
 
 TODO: Image with diferent blocks
 
@@ -22,7 +22,7 @@ Find **information about collections** and **how to install** them on this link:
 * Download the **ZIP file** from the [latest release]() TODO
 * ...or get the ZIP file with the **latest changes** from the main branch: [iceCoders.zip](https://github.com/FPGAwars/iceCoders/archive/refs/heads/main.zip)
 
-# Encoders
+# Binary Encoders
 
 TODO...
 
