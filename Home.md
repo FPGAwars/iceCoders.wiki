@@ -6,6 +6,7 @@
 * [Installation in Icestudio](#installation-in-icestudio)  
   * [Quick Downloads](#quick-download) 
 * [Binary Encoders](#binary-encoders)  
+  * [Encoder 2-1](#encoder-2-1)  
 
 -------
 
