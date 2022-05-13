@@ -22,7 +22,9 @@ Find **information about collections** and **how to install** them on this link:
 * Download the **ZIP file** from the [latest release]() TODO
 * ...or get the ZIP file with the **latest changes** from the main branch: [iceCoders.zip](https://github.com/FPGAwars/iceCoders/archive/refs/heads/main.zip)
 
-# Multiplexers
+# Encoders
+
+TODO...
 
 The main multiplexers are **2-to-1**, **4-to-1** and **8-to-1**. There are different flavours for all of them: Standard, Bus input and N-bits channel
 
