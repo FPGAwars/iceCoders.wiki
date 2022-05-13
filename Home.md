@@ -5,6 +5,7 @@
 * [Introduction](#introduction) 
 * [Installation in Icestudio](#installation-in-icestudio)  
   * [Quick Downloads](#quick-download) 
+  * [Binary Encoders](#binary-encoders)  
 
 -------
 
