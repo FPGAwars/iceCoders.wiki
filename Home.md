@@ -10,6 +10,7 @@
     * [Standard Encoder 2-1](#standard-encoder-2-1)  
       * [Example 1: Encoder-2-1 with buttons and LEDs](#example-1-encoder-2-1-with-buttons-and-leds)  
       * [Implementation](#implementation)  
+    * [Encoder 2-1](#encoder-2-1-bus)  
 
 -------
 
