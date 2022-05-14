@@ -69,12 +69,15 @@ The **Encoder-2-1-verilog** is exactly the same than the **Encoder-2-1**, but im
 TODO
 
 
-![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-2-1-05.png)
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-2-1-04.png)
 
 This is the **verilog code**:
 
 ```verilog
-assign o = sel ? i1 : i0;
+//-- 2-1 Enconder
+assign out = i1;
+
+assign nz = i1 | i0;
 ```
 
 
