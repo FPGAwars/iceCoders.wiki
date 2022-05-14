@@ -81,6 +81,7 @@ assign nz = i1 | i0;
 
 ### Encoder-2-1 Bus
 
+TODO
 
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
