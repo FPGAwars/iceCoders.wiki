@@ -57,6 +57,24 @@ This example is available on the `File/Examples/01-Encoder-2-1/Alhambra-II/01-En
 
 ![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-2-1-02.png)
 
+#### Implementation
+
+The **2-to-1 Encoder** is implemented from **logic gates**
+
+TODO
+
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-2-1-03.png)
+
+The **Mux-2-1-verilog** is exactly the same than the **Mux-2-1**, but implemented directly in **verilog**:
+
+![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-2-1-05.png)
+
+This is the **verilog code**:
+
+```verilog
+assign o = sel ? i1 : i0;
+```
+
 
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
