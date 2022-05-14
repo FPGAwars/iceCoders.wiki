@@ -42,11 +42,14 @@ The **basic 2-to-1 binary encoder** have two 1-bit inputs and two 1-bit outputs.
 
 The **binary codification** is as follows. It assumes that there is **only one active input** at anytime. If the input 1 is active, the data output is 1. On the contrary, if the input 0 is active, the data output is 0.  This is only valid if the nz ouptut is 1.  In case none of the inputs are active, nz is 0, meaning that there is no number to encode
 
+It can happen that both inputs, 0 and 1, are active. In that case, input 1 has the priority and the encoded number produced at the output is 1. This is the **truth table** of the Encoder 2-1:
 
-
-
-
-TODO
+| Input 1 | Input 0 | out | nz | Description |
+|---------|---------|-----|----|-------------|
+|   0     |   0     |  0  |  0 | No inputs active |
+|   0     |   1     |  0  |  1 | Input 0 active  |
+|   1     |   0     |  1  |  1 | Input 1 active |
+|   1     |   1     |  1  |  1 | Input 1 active |
 
 #### Example 1: Encoder-2-1 with buttons and LEDs
 
