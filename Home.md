@@ -53,6 +53,11 @@ It can happen that **both inputs**, 0 and 1, are **active**. In that case, as th
 
 #### Example 1: Encoder-2-1 with buttons and LEDs
 
+This example is available on the `File/Examples/01-Encoder-2-1/Alhambra-II/01-Encoder-2-1-button-LED menu`.
+
+TODO
+ It is an example of manually testing a **2-to-1 Mux** with a **button** and one **LED**, for the **Alhambra-II** ICE40 FPGA board. The LED is ON at its maximum bright when the button is not pressed. When the button is pressed the Led lights at half power
+
 TODO
 
 -------
