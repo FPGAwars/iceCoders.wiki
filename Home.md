@@ -66,15 +66,13 @@ The **2-to-1 Encoder** is implemented from **logic gates**
 
 The **Encoder-2-1-verilog** is exactly the same than the **Encoder-2-1**, but implemented directly in **verilog**:
 
-TODO
-
 
 ![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-2-1-04.png)
 
 This is the **verilog code**:
 
 ```verilog
-//-- 2-1 Enconder
+//-- 2-1 Encoder
 assign out = i1;
 
 assign nz = i1 | i0;
