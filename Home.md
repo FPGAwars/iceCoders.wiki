@@ -90,9 +90,7 @@ The **Encoder-2-1-bus** component is exactly the same as the Encoder-2-1, but bo
 
 The **Encoder-2-1-Bus** is implemented with an split block connected to an Encoder-2-1
 
-TODO
-
-![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/mux-2-1-07.png)
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-2-1-06.png)
 
 TODO
 
