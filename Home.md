@@ -14,6 +14,7 @@
       * [Implementation](#implementation-1)  
     * [Encoder-2-1 with active low inputs](#encoders-2-1-with-active-low-inputs)  
       * [Encoder 2-1-neg](#encoder-2-1-neg)  
+      * [Encoder 2-1-Bus-neg](#encoder-2-1-bus-neg)  
 
 -------
 
