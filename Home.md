@@ -115,18 +115,14 @@ There are **two kinds** of 2-1 enconders with active low inputs depending on how
 
 It is implemented with a 2-1 Enconder and two not gates connected to its inputs
 
-(Picture)
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-2-1-08.png)
 
 #### Encoder-2-1-Bus-neg
 
 It is implemented similarly, but using a 2-bits input NOT gate
 
-(Picture)
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-2-1-09.png)
 
-
-
-
-TODO
 
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
