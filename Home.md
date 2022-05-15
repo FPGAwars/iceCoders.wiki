@@ -88,7 +88,7 @@ The **Encoder-2-1-bus** component is exactly the same as the Encoder-2-1, but bo
 
 #### Implementation
 
-The **Encoder-2-1-Bus** is implemented with an split block connected to a Encoder-2-1
+The **Encoder-2-1-Bus** is implemented with an split block connected to an Encoder-2-1
 
 TODO
 
