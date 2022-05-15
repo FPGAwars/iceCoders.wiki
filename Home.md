@@ -93,7 +93,37 @@ The **Encoder-2-1-Bus** is implemented with an split block connected to an Encod
 
 ![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-2-1-06.png)
 
-### Encoder-2-1 with active low inputs
+### Encoders 2-1 with active low inputs
+
+It is very common that the **inputs** to a binary encoder are **active low** (For example when connected to a buttons through a pull-up resistor). In these cases the **truth table** is as follows:
+
+| Input 1 | Input 0 | out | nz | Description |
+|---------|---------|-----|----|-------------|
+|   1     |   1     |  0  |  0 | No inputs active |
+|   1     |   0     |  0  |  1 | Input 0 active  |
+|   0     |   1     |  1  |  1 | Input 1 active |
+|   0     |   0     |  1  |  1 | Input 1 active |
+
+Notice that the outputs have the same values. Only the inputs are negated with respect the original 2-1 encoder
+
+There are **two kinds** of 2-1 enconders with active low inputs depending on how we group the inputs: 2 wires or 2-bits Bus
+
+(Picture)
+
+#### Encoder-2-1-neg
+
+It is implemented with a 2-1 Enconder and two not gates connected to its inputs
+
+(Picture)
+
+#### Encoder-2-1-Bus-neg
+
+It is implemented similarly, but using a 2-bits input NOT gate
+
+(Picture)
+
+
+
 
 TODO
 
