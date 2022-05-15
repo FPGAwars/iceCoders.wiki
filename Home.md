@@ -84,6 +84,8 @@ assign nz = i1 | i0;
 
 The **Encoder-2-1-bus** component is exactly the same as the Encoder-2-1, but both inputs, i0 and i1 are taken from the input bus instead of from isolated wires
 
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-2-1-05.png)
+
 TODO
 
 -------
