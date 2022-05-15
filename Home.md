@@ -15,6 +15,7 @@
     * [Encoder-2-1 with active low inputs](#encoders-2-1-with-active-low-inputs)  
       * [Encoder 2-1-neg](#encoder-2-1-neg)  
       * [Encoder 2-1-Bus-neg](#encoder-2-1-bus-neg)  
+      * [Example 2: Encoder-2-1-bus-neg with buttons and LEDs](#example-2-encoder-2-1-bus-neg-with-buttons-and-leds)  
 
 -------
 
