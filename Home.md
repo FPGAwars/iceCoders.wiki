@@ -39,7 +39,7 @@ TODO...
 
 ### Standard Encoder 2-1
 
-The **basic 2-to-1 binary encoder** have two 1-bit inputs and two 1-bit outputs. Then inputs correspond to a 2-bit number that we want to encode into the **out** output (1-bit). The other output is **nz**. It is used to validate the output number. If nz is active, it means that there is a **valid encoded number** in **out**
+The **basic 2-to-1 binary encoder** have two 1-bit inputs and two 1-bit outputs. These inputs correspond to a 2-bit number that we want to encode into the **out** output (1-bit). The other output is **nz**. It is used to validate the output number. If nz is active, it means that there is a **valid encoded number** in **out**
 
 ![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-2-1-01.png)
 
@@ -81,6 +81,8 @@ assign nz = i1 | i0;
 ```
 
 ### Encoder-2-1 Bus
+
+The Encoder-2-1-bus component is exactly the same as the Encoder-2-1, but both inputs, i0 and i1 are taken from the input bus instead of from isolated wires
 
 TODO
 
