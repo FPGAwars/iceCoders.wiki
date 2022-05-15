@@ -108,7 +108,7 @@ Notice that the outputs have the same values. Only the inputs are negated with r
 
 There are **two kinds** of 2-1 enconders with active low inputs depending on how we group the inputs: 2 wires or 2-bits Bus
 
-(Picture)
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-2-1-07.png)
 
 #### Encoder-2-1-neg
 
