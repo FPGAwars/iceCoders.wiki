@@ -12,6 +12,7 @@
       * [Implementation](#implementation)  
     * [Encoder-2-1 Bus](#encoder-2-1-bus)  
       * [Implementation](#implementation-1)  
+    * [Encoder-2-1 with active low inputs](#encoder-2-1-with-active-low-inputs)  
 
 -------
 
@@ -92,7 +93,7 @@ The **Encoder-2-1-Bus** is implemented with an split block connected to an Encod
 
 ![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-2-1-06.png)
 
-### Encoder-2-1 for active low inputs
+### Encoder-2-1 with active low inputs
 
 TODO
 
