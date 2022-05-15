@@ -92,6 +92,8 @@ The **Encoder-2-1-Bus** is implemented with an split block connected to an Encod
 
 ![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-2-1-06.png)
 
+### Encoder-2-1 for active low inputs
+
 TODO
 
 -------
