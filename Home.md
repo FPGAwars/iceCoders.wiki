@@ -124,6 +124,7 @@ It is implemented similarly, but using a 2-bits input NOT gate
 
 ![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-2-1-09.png)
 
+#### Example 2: Encoder-2-1-Bus-neg with buttons and LEDs
 
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
