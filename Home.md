@@ -143,6 +143,8 @@ The **basic 4-to-2 binary encoder** have four 1-bit inputs and three 1-bit outpu
 
 TODO
 
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-2-1-01.png)
+
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
 
