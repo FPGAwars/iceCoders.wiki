@@ -40,7 +40,7 @@ TODO...
 
 ## Encoder 2-1
 
-TODO...
+All the binary encoders are built from the basic **2-to-1 Encoder**, which in turn is built from **logic gates**. There are different flavours
 
 ### Standard Encoder 2-1
 
