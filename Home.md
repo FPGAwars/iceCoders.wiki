@@ -16,6 +16,7 @@
       * [Encoder 2-1-neg](#encoder-2-1-neg)  
       * [Encoder 2-1-Bus-neg](#encoder-2-1-bus-neg)  
       * [Example 2: Encoder-2-1-bus-neg with buttons and LEDs](#example-2-encoder-2-1-bus-neg-with-buttons-and-leds)  
+  * [Encoder 4-1](https://github.com/FPGAwars/iceCoders/wiki#encoder-4-2)  
 
 -------
 
