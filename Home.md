@@ -131,6 +131,10 @@ Example of use of the 2-1 Encoder with active low inputs. It works exactly as th
 
 ![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-2-1-10.png)
 
+## Encoder 4-2
+
+
+
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
 
