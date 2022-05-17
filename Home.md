@@ -134,7 +134,9 @@ Example of use of the 2-1 Encoder with active low inputs. It works exactly as th
 
 ## Encoder 4-2
 
+The **4-to-2** Binary enconder is built from **2-to-1** Encoders, which in turn are built from **logic gates**. There are different flavours
 
+### Standard Encoder 4-2
 
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
