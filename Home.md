@@ -20,6 +20,7 @@
     * [Standard Encoder 4-2](#standard-encoder-4-2)  
       * [Example 3: Encoder 4-2 with buttons and LEDs](#example-3-encoder-4-2-with-buttons-and-leds)  
       * [Implementation](#implementation-2)  
+    * [Encoder-4-2 Bus](#encoder-4-2-bus)  
 
 -------
 
