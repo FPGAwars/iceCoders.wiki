@@ -143,7 +143,19 @@ The **basic 4-to-2 binary encoder** have four 1-bit inputs and three 1-bit outpu
 
 ![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-4-2-01.png)
 
-TODO
+The **binary codification**, with priority is shown on this table: 
+
+| I3 | I2 | I1 | I0 | out | nz | Description |
+|----|----|----|----|-----|----|-------------|
+|  0 | 0  | 0  |  0 |  0  |  0 | No inputs active |
+|  0 | 0  | 0  |  1 |  1  |  1 | Input 0 active  |
+|  0 | 0  | 1  |  x |  1  |  1 | Input 1 active |
+|  0 | 1  | x  |  x |  1  |  1 | Input 2 active |
+|  1 | x  | x  |  x |  x  |  1 | Input 3 active |
+
+The *x* means "Don't care". It does not matter the x value (0 or 1). The highest priority is for the most significant bit (I3). The lowest priority for the least significant bit (I0)
+
+#### Example 2: Encoder-4-2 with buttons and LEDs
 
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
