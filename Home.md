@@ -141,9 +141,9 @@ The **4-to-2** Binary enconder is built from **2-to-1** Encoders, which in turn 
 
 The **basic 4-to-2 binary encoder** have four 1-bit inputs and three 1-bit outputs. These inputs correspond to a 4-bit number that we want to encode into the **out** output (2-bits). The other output is **nz**. It is used to validate the output number. If nz is active, it means that there is a **valid encoded number** in **out**
 
-TODO
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-4-2-01.png)
 
-![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-2-1-01.png)
+TODO
 
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
