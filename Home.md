@@ -166,6 +166,14 @@ The switch SW1 is used for shifting the "1" bit to the other flip-flips so that 
 
 #### Implementation
 
+The **4-to-2 Encoder** is implemented from two **2-1 enconders**, one **mux-2-1** and **logic gates**
+
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-4-2-03.png)
+
+The **Encoder-4-2-verilog** is exactly the same than the **Encoder-4-2**, but implemented directly in **verilog**:
+
+TODO
+
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
 
