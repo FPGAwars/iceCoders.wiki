@@ -173,6 +173,34 @@ The **4-to-2 Encoder** is implemented from two **2-1 enconders**, one **mux-2-1*
 
 The **Encoder-4-2-verilog** is exactly the same than the **Encoder-4-2**, but implemented directly in **verilog**:
 
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-4-2-04.png)
+
+This is the **verilog code**:
+
+```verilog
+//-- 4-2 Binary encoder with priority
+
+reg [1:0]out;
+wire [3:0]y = {i3, i2, i1, i0};
+
+always @*
+begin
+  casex(y)
+    4'b0001: out = 2'b00;
+    4'b001x: out = 2'b01;
+    4'b01xx: out = 2'b10;
+    4'b1xxx: out = 2'b11;
+    default: out = 2'b00;
+  endcase
+end
+
+assign {o1,o0} = out;
+
+assign nz = |y;
+```
+
+### Encoder-4-2 Bus
+
 TODO
 
 -------
