@@ -23,6 +23,7 @@
     * [Encoder-4-2 Bus](#encoder-4-2-bus)  
       * [Implementation](#implementation-3)  
     * [Encoders 4-2 with active low inputs](#encoders-4-2-with-active-low-inputs)  
+      * [Encoder 4-2 neg](#encoder-4-2-neg)  
 
 
 # Introduction
