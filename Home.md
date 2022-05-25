@@ -23,7 +23,6 @@
     * [Encoder-4-2 Bus](#encoder-4-2-bus)  
       * [Implementation](#implementation-3)  
 
--------
 
 # Introduction
 
@@ -209,7 +208,13 @@ The **Encoder-4-2-bus** component is exactly the same as the Encoder-4-2, but bo
 
 #### Implementation
 
+The **Encoder-4-2-Bus** is implemented with an split block connected to an Encoder-4-2
+
 TODO
+
+
+
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-2-1-06.png)
 
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
