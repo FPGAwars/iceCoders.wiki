@@ -215,20 +215,21 @@ The **Encoder-4-2-Bus** is implemented with an split block connected to an Encod
 
 ### Encoders 4-2 with active low inputs
 
+It is very common that the **inputs** to a binary encoder are **active low** (For example when connected to buttons through pull-up resistors). In these cases the **truth table** is as follows:
+
+| Input 3 | Input 2 |Input 1 | Input 0 | out  | nz | Description |
+|---------|---------|--------|---------|------|----|-------------|
+|   1     |   1     |   1    |   1     |  00  |  0 | No inputs active |
+|   1     |   1     |   1    |   0     |  00  |  1 | Input 0 active  |
+|   1     |   1     |   0    |   x     |  01  |  1 | Input 1 active |
+|   1     |   0     |   x    |   x     |  10  |  1 | Input 2 active |
+|   0     |   x     |   x    |   x     |  11  |  1 | Input 3 active |
+
+Notice that the outputs have the same values. Only the inputs are negated with respect the original 4-2 encoder
+
+There are **two kinds** of 4-2 enconders with active low inputs depending on how we group the inputs: 4 wires or 4-bits Bus
+
 TODO
-
-It is very common that the **inputs** to a binary encoder are **active low** (For example when connected to a buttons through a pull-up resistor). In these cases the **truth table** is as follows:
-
-| Input 1 | Input 0 | out | nz | Description |
-|---------|---------|-----|----|-------------|
-|   1     |   1     |  0  |  0 | No inputs active |
-|   1     |   0     |  0  |  1 | Input 0 active  |
-|   0     |   1     |  1  |  1 | Input 1 active |
-|   0     |   0     |  1  |  1 | Input 1 active |
-
-Notice that the outputs have the same values. Only the inputs are negated with respect the original 2-1 encoder
-
-There are **two kinds** of 2-1 enconders with active low inputs depending on how we group the inputs: 2 wires or 2-bits Bus
 
 ![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-2-1-07.png)
 
