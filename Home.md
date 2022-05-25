@@ -231,6 +231,26 @@ There are **two kinds** of 4-2 enconders with active low inputs depending on how
 
 ![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-2-1-07.png)
 
+#### Encoder-4-2-neg
+
+TODO
+
+It is implemented with a 2-1 Enconder and two not gates connected to its inputs
+
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-2-1-08.png)
+
+#### Encoder-2-1-Bus-neg
+
+It is implemented similarly, but using a 2-bits input NOT gate
+
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-2-1-09.png)
+
+#### Example 2: Encoder-2-1-Bus-neg with buttons and LEDs
+
+Example of use of the 2-1 Encoder with active low inputs. It works exactly as the example 1, but the buttons are external (connected with pull-ups) and connected by a 2-bits bus
+
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-2-1-10.png)
+
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
 
