@@ -202,6 +202,14 @@ assign nz = |y;
 
 ### Encoder-4-2 Bus
 
+The **Encoder-4-2-bus** component is exactly the same as the Encoder-4-2, but both the input number and the output encoded number are Buses instead of isolated wires
+
+TODO
+
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-2-1-05.png)
+
+#### Implementation
+
 TODO
 
 -------
