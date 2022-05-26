@@ -241,11 +241,9 @@ It is implemented with a 4-2 Enconder and four not gates connected to its inputs
 
 #### Encoder-4-2-Bus-neg
 
-TODO
+It is implemented similarly, but using a 4-bits input NOT gate
 
-It is implemented similarly, but using a 2-bits input NOT gate
-
-![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-2-1-09.png)
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-4-2-09.png)
 
 #### Example 2: Encoder-2-1-Bus-neg with buttons and LEDs
 
