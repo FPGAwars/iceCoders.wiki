@@ -328,6 +328,8 @@ assign {o2,o1,o0} = out;
 assign nz = |y;
 ```
 
+### Encoder-8-3 Bus
+
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
 
