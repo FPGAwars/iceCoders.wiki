@@ -305,8 +305,6 @@ This is the **verilog code**:
 ```verilog
 //-- 8-3 Binary encoder with priority
 
-//-- 8-3 Binary encoder with priority
-
 reg [2:0]out;
 wire [7:0]y = {i7,i6,i5,i4,i3, i2, i1, i0};
 
