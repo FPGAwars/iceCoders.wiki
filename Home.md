@@ -292,11 +292,9 @@ The switch SW1 is used for shifting the "1" bit to the other flip-flips so that 
 
 #### Implementation
 
-TODO
+The **8-to-3 Encoder** is implemented from two **4-2 enconders**, one 2-bits **mux-2-1** and **logic gates**
 
-The **4-to-2 Encoder** is implemented from two **2-1 enconders**, one **mux-2-1** and **logic gates**
-
-![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-4-2-03.png)
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-8-3-03.png)
 
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
