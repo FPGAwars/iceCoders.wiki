@@ -266,17 +266,21 @@ The **basic 8-to-4 binary encoder** have eight 1-bit inputs and four 1-bit outpu
 
 The **binary codification**, with priority is shown on this table: 
 
-TODO
+| I7 | I6 | I5 | I4 | I3 | I2 | I1 | I0 | out | nz | Description |
+|----|----|----|----|----|----|----|----|-----|----|-------------|
+|  0 | 0  | 0  |  0 | 0  | 0  | 0  |  0 | 000 |  0 | No inputs active |
+|  0 | 0  | 0  |  0 | 0  | 0  | 0  |  1 | 000 |  1 | Input 0 active  |
+|  0 | 0  | 0  |  0 | 0  | 0  | 1  |  x | 001 |  1 | Input 1 active |
+|  0 | 0  | 0  |  0 | 0  | 1  | x  |  x | 010 |  1 | Input 2 active |
+|  0 | 0  | 0  |  0 | 1  | x  | x  |  x | 011 |  1 | Input 3 active |
+|  0 | 0  | 0  |  1 | x  | x  | x  |  x | 100 |  1 | Input 4 active |
+|  0 | 0  | 1  |  x | x  | x  | x  |  x | 101 |  1 | Input 5 active |
+|  0 | 1  | x  |  x | x  | x  | x  |  x | 110 |  1 | Input 6 active |
+|  1 | x  | x  |  x | x  | x  | x  |  x | 111 |  1 | Input 7 active |
 
-| I3 | I2 | I1 | I0 | out | nz | Description |
-|----|----|----|----|-----|----|-------------|
-|  0 | 0  | 0  |  0 |  0  |  0 | No inputs active |
-|  0 | 0  | 0  |  1 |  1  |  1 | Input 0 active  |
-|  0 | 0  | 1  |  x |  1  |  1 | Input 1 active |
-|  0 | 1  | x  |  x |  1  |  1 | Input 2 active |
-|  1 | x  | x  |  x |  x  |  1 | Input 3 active |
+The *x* means "Don't care". It does not matter the x value (0 or 1). The highest priority is for the most significant bit (I7). The lowest priority for the least significant bit (I0)
 
-The *x* means "Don't care". It does not matter the x value (0 or 1). The highest priority is for the most significant bit (I3). The lowest priority for the least significant bit (I0)
+#### Example 5: Encoder-8-3 with buttons and LEDs
 
 TODO
 
