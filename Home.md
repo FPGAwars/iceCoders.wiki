@@ -289,6 +289,13 @@ This example is available on the `File/Examples/05-Encoder-8-3/Alhambra-II/05-En
 
 The switch SW1 is used for shifting the "1" bit to the other flip-flips so that the following pattern is generated in the bits a7-a0: `00000000`, `10000000`, `01000000`, `00100000`, `00001000`, `00000100`, `00000010`, `00000001`. These are the 8-bit numbers to be encoded into 3-bits
 
+#### Implementation
+
+TODO
+
+The **4-to-2 Encoder** is implemented from two **2-1 enconders**, one **mux-2-1** and **logic gates**
+
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-4-2-03.png)
 
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
