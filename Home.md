@@ -331,6 +331,12 @@ assign nz = |y;
 
 ### Encoder-8-3 Bus
 
+The **Encoder-8-3-bus** component is exactly the same as the Encoder-8-2, but both the input number and the output encoded number are Buses instead of isolated wires
+
+TODO
+
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-4-2-05.png)
+
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
 
