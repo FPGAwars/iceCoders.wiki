@@ -28,6 +28,7 @@
       * [Example 4: Encoder-4-2-Bus-neg](#example-4-encoder-4-2-bus-neg-with-buttons-and-leds)  
   * [Encoder 8-3](#encoder-8-3)  
     * [Standard Encoder 8-3](#standard-encoder-8-3)  
+    
 
 # Introduction
 
@@ -261,12 +262,11 @@ The **8-to-3** Binary enconder is built from **4-to-2** Encoders, which in turn 
 
 The **basic 8-to-4 binary encoder** have eight 1-bit inputs and four 1-bit outputs. These inputs correspond to a 4-bit number that we want to encode into the **out** output (3-bits). The other output is **nz**. It is used to validate the output number. If nz is active, it means that there is a **valid encoded number** in **out**
 
-
-TODO
-
-![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-4-2-01.png)
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-8-3-01.png)
 
 The **binary codification**, with priority is shown on this table: 
+
+TODO
 
 | I3 | I2 | I1 | I0 | out | nz | Description |
 |----|----|----|----|-----|----|-------------|
