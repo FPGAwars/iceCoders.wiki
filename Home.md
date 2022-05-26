@@ -252,6 +252,10 @@ Example of use of the 4-2 Encoder with active low inputs. Four external buttons 
 
 ![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-4-2-10.png)
 
+## Encoder 8-3
+
+TODO
+
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
 
