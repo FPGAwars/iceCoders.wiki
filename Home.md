@@ -247,11 +247,9 @@ It is implemented similarly, but using a 4-bits input NOT gate
 
 #### Example 4: Encoder-4-2-Bus-neg with buttons and LEDs
 
-Example of use of the 4-2 Encoder with active low inputs. Four external buttons are connected using pull-ups resistors (So that they are work with negative logic: 1 means the button is idle, 0 if the button is pressed)
+Example of use of the 4-2 Encoder with active low inputs. Four external buttons are connected using pull-ups resistors (So that they work with negative logic: 1 means the button is idle, 0 if the button is pressed)
 
-TODO
-
-![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-2-1-10.png)
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-4-2-10.png)
 
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
