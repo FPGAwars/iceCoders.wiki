@@ -28,7 +28,7 @@
       * [Example 4: Encoder-4-2-Bus-neg](#example-4-encoder-4-2-bus-neg-with-buttons-and-leds)  
   * [Encoder 8-3](#encoder-8-3)  
     * [Standard Encoder 8-3](#standard-encoder-8-3)  
-    * [Example 5: Encoder 8-3](#example-5-encoder-8-3-with-buttons-and-leds)  
+      * [Example 5: Encoder 8-3](#example-5-encoder-8-3-with-buttons-and-leds)  
     
 
 # Introduction
