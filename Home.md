@@ -30,6 +30,7 @@
     * [Standard Encoder 8-3](#standard-encoder-8-3)  
       * [Example 5: Encoder 8-3](#example-5-encoder-8-3-with-buttons-and-leds)  
       * [Implementation](#implementation-4)  
+    * [Encoder-8-3 Bus](#encoder-8-3-bus)  
     
 
 # Introduction
