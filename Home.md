@@ -36,7 +36,7 @@
       * [Encoder-8-3-neg](#encoder-8-3-neg)  
       * [Encoder-8-3-Bus-neg](#encoder-8-3-bus-neg)  
       * [Example 6: Encoder 8-3-Bus-neg](#example-6-encoder-8-3-bus-neg-with-buttons-and-leds)  
-    
+* [Binary Decoders](#binary-decoders)  
 
 # Introduction
 
