@@ -369,13 +369,11 @@ There are **two kinds** of 8-3 enconders with active low inputs depending on how
 
 #### Encoder-8-3-neg
 
-TODO
+It is implemented with a 8-3 Enconder and eight not gates connected to its inputs
 
-It is implemented with a 4-2 Enconder and four not gates connected to its inputs
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-8-3-08.png)
 
-![](https://raw.githubusercontent.com/FPGAwars/iceCoders/main/wiki/images/encoder-4-2-08.png)
-
-#### Encoder-4-2-Bus-neg
+#### Encoder-8-3-Bus-neg
 
 It is implemented similarly, but using a 4-bits input NOT gate
 
