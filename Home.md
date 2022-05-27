@@ -387,6 +387,18 @@ Example of use of the 8-3 Encoder with active low inputs. Four external buttons 
 
 ![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-8-3-10.png)
 
+# Binary Decoders
+
+TODO...
+
+## Decoders 2-1
+
+All the binary decoders are built from the basic **2-to-1 Decoder**, which in turn is built from **logic gates**. There are different flavours
+
+### Standard Decoder 2-1
+
+TODO
+
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
 
