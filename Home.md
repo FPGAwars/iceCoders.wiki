@@ -345,21 +345,25 @@ The **Encoder-8-3-Bus** is implemented with an split block connected to an Encod
 
 ### Encoders 8-3 with active low inputs
 
-TODO
-
 It is very common that the **inputs** to a binary encoder are **active low** (For example when connected to buttons through pull-up resistors). In these cases the **truth table** is as follows:
 
-| Input 3 | Input 2 |Input 1 | Input 0 | out  | nz | Description |
-|---------|---------|--------|---------|------|----|-------------|
-|   1     |   1     |   1    |   1     |  00  |  0 | No inputs active |
-|   1     |   1     |   1    |   0     |  00  |  1 | Input 0 active  |
-|   1     |   1     |   0    |   x     |  01  |  1 | Input 1 active |
-|   1     |   0     |   x    |   x     |  10  |  1 | Input 2 active |
-|   0     |   x     |   x    |   x     |  11  |  1 | Input 3 active |
+|I7|I6|I5| I4 | I3 | I2 |I1 | I0 | out  | nz | Description |
+|--|--|--|----|----|---|----|----|----|----|-------------|
+|1 |1 |1 | 1  | 1  | 1 | 1  | 1  |000 |  0 | No inputs active |
+|1 |1 |1 | 1  | 1  | 1 | 1  | 0  |000 |  1 | Input 0 active  |
+|1 |1 |1 | 1  | 1  | 1 | 0  | x  |001 |  1 | Input 1 active |
+|1 |1 |1 | 1  | 1  | 0 | x  | x  |010 |  1 | Input 2 active |
+|1 |1 |1 | 1  | 0  | x | x  | x  |011 |  1 | Input 3 active |
+|1 |1 |1 | 0  | x  | x | x  | x  |100 |  1 | Input 4 active |
+|1 |1 |0 | x  | x  | x | x  | x  |101 |  1 | Input 5 active |
+|1 |0 |x | x  | x  | x | x  | x  |110 |  1 | Input 6 active |
+|0 |x |x |x   | x  | x | x  | x  |111 |  1 | Input 7 active |
 
-Notice that the outputs have the same values. Only the inputs are negated with respect the original 4-2 encoder
+Notice that the outputs have the same values. Only the inputs are negated with respect the original 8-3 encoder
 
-There are **two kinds** of 4-2 enconders with active low inputs depending on how we group the inputs: 4 wires or 4-bits Bus
+There are **two kinds** of 8-3 enconders with active low inputs depending on how we group the inputs: 8 wires or 8-bits Bus
+
+TODO
 
 ![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-2-1-07.png)
 
