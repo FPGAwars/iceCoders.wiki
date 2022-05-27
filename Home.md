@@ -376,9 +376,9 @@ It is implemented with a 8-3 Enconder and eight not gates connected to its input
 
 #### Encoder-8-3-Bus-neg
 
-It is implemented similarly, but using a 4-bits input NOT gate
+It is implemented similarly, but using a 8-bits input NOT gate
 
-![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-4-2-09.png)
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-8-3-09.png)
 
 #### Example 6: Encoder-8-3-Bus-neg with buttons and LEDs
 
