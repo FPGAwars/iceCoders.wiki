@@ -32,6 +32,7 @@
       * [Implementation](#implementation-4)  
     * [Encoder-8-3 Bus](#encoder-8-3-bus)  
       * [Implementation](#implementation-5)  
+    * [Encoders-8-3 with Active low inputs](#encoders-8-3-with-active-low-inputs)  
     
 
 # Introduction
