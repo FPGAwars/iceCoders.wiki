@@ -363,9 +363,16 @@ Notice that the outputs have the same values. Only the inputs are negated with r
 
 There are **two kinds** of 8-3 enconders with active low inputs depending on how we group the inputs: 8 wires or 8-bits Bus
 
+
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-8-3-07.png)
+
+#### Example 6: Encoder-8-3-Bus-neg with buttons and LEDs
+
 TODO
 
-![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-2-1-07.png)
+Example of use of the 8-3 Encoder with active low inputs. Four external buttons are connected using pull-ups resistors (So that they work with negative logic: 1 means the button is idle, 0 if the button is pressed)
+
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-4-2-10.png)
 
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
