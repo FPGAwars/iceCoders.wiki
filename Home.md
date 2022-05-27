@@ -34,6 +34,7 @@
       * [Implementation](#implementation-5)  
     * [Encoders-8-3 with Active low inputs](#encoders-8-3-with-active-low-inputs)  
       * [Encoder-8-3-neg](#encoder-8-3-neg)  
+      * [Encoder-8-3-Bus-neg](#encoder-8-3-bus-neg)  
     
 
 # Introduction
