@@ -481,6 +481,15 @@ It is implemented similarly, but using a 2-bits input NOT gate
 
 ![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/decoder-1-2-09.png)
 
+#### Example 8: Decoder-1-2-Bus-neg with buttons and LEDs
+
+TODO
+
+Example of use of the 2-1 Encoder with active low inputs. It works exactly as the example 1, but the buttons are external (connected with pull-ups) and connected by a 2-bits bus
+
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-2-1-10.png)
+
+
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
 
