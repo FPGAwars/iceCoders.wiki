@@ -451,6 +451,25 @@ The **Decoder-1-2-Bus** is implemented with a Decoder-1-2 and a 2-bits join bloc
 
 ![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/decoder-1-2-06.png)
 
+### Decoders 1-2 with active low outputs
+
+TODO
+
+It is very common that the **inputs** to a binary encoder are **active low** (For example when connected to a buttons through a pull-up resistor). In these cases the **truth table** is as follows:
+
+| Input 1 | Input 0 | out | nz | Description |
+|---------|---------|-----|----|-------------|
+|   1     |   1     |  0  |  0 | No inputs active |
+|   1     |   0     |  0  |  1 | Input 0 active  |
+|   0     |   1     |  1  |  1 | Input 1 active |
+|   0     |   0     |  1  |  1 | Input 1 active |
+
+Notice that the outputs have the same values. Only the inputs are negated with respect the original 2-1 encoder
+
+There are **two kinds** of 2-1 enconders with active low inputs depending on how we group the inputs: 2 wires or 2-bits Bus
+
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-2-1-07.png)
+
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
 
