@@ -424,22 +424,17 @@ This example is available on the `File/Examples/07-Decoder-1-2/Alhambra-II/07-De
 
 The **1-to-2 Decoder** is implemented from **logic gates**
 
-TODO
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/decoder-1-2-03.png)
 
-![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-2-1-03.png)
+The **Decoder-1-2-verilog** is exactly the same than the **Decoder-1-2**, but implemented directly in **verilog**:
 
-The **Encoder-2-1-verilog** is exactly the same than the **Encoder-2-1**, but implemented directly in **verilog**:
-
-
-![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-2-1-04.png)
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/decoder-1-2-04.png)
 
 This is the **verilog code**:
 
 ```verilog
-//-- 2-1 Encoder
-assign out = i1;
-
-assign nz = i1 | i0;
+//-- 1-2 Decoder
+assign {i1,i0} = 1 << y;
 ```
 
 -------
