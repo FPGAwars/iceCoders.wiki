@@ -399,8 +399,6 @@ All the binary decoders are built from the basic **1-to-2 Decoder**, which in tu
 
 ### Standard Decoder 1-2
 
-TODO
-
 The **basic 1-to-2 binary decoder** have one 1-bit input and two 1-bit outputs. The input correspond to a 1-bit number that we want to decode into the two output bits
 
 ![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/decoder-1-2-01.png)
@@ -413,6 +411,14 @@ The **binary decodification** is shown on this table:
 |   1    |    1     |     0    | Output 1 active |
 
 Notice that there are always one output active
+
+#### Example 7: Decoder-1-2 with button and LEDs
+
+TODO
+
+This example is available on the `File/Examples/01-Encoder-2-1/Alhambra-II/01-Encoder-2-1-button-LED menu`. It is an example of manually testing a **2-to-1 encoder** with two **buttons** and two **LEDs**, for the **Alhambra-II** ICE40 FPGA board. The LED7 is the output. It shows the encoded number. The LED0 is the nz output. Only when this LED is on, the output is valid
+
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-2-1-02.png)
 
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
