@@ -442,9 +442,7 @@ assign {i1,i0} = 1 << y;
 
 The **Decoder-1-2-bus** component is exactly the same as the Decoder-1-2, but both outputs, o0 and o1 are grouped into a Bus
 
-TODO:
-
-![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-2-1-05.png)
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/decoder-1-2-05.png)
 
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
