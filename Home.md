@@ -465,9 +465,7 @@ The inputs are negated with respect the original 1-2 decoder
 
 There are **two kinds** of 1-2 decoders with active low outputs depending on how we group the outputs: 2 wires or 2-bits Bus
 
-TODO
-
-![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-2-1-07.png)
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/decoder-1-2-07.png)
 
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
