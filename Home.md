@@ -498,21 +498,17 @@ The **2-to-4** Binary decoder is built from **1-to-2** decoders, which in turn a
 
 The **basic 2-to-4 binary decoder** have two 1-bit inputs and four 1-bit outputs. These outputs correspond to a 4-bit encoded number
 
-TODO
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/decoder-2-4-01.png)
 
-![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-4-2-01.png)
+The **binary decodification** is shown on this table: 
 
-The **binary codification**, with priority is shown on this table: 
+| I1 | I0 | O3 | O2 | O1 | O0 | Description |
+|----|----|----|----|----|----|-------------|
+|  0 | 0  | 0  |  0 | 0  | 1  | Output 0 active |
+|  0 | 1  | 0  |  0 | 1  | 0  | Output 1 active |
+|  1 | 0  | 0  |  1 | 0  | 0  | Output 2 active |
+|  1 | 1  | 1  |  0 | 0  | 0  | Output 3 active | 
 
-| I3 | I2 | I1 | I0 | out | nz | Description |
-|----|----|----|----|-----|----|-------------|
-|  0 | 0  | 0  |  0 |  0  |  0 | No inputs active |
-|  0 | 0  | 0  |  1 |  1  |  1 | Input 0 active  |
-|  0 | 0  | 1  |  x |  1  |  1 | Input 1 active |
-|  0 | 1  | x  |  x |  1  |  1 | Input 2 active |
-|  1 | x  | x  |  x |  x  |  1 | Input 3 active |
-
-The *x* means "Don't care". It does not matter the x value (0 or 1). The highest priority is for the most significant bit (I3). The lowest priority for the least significant bit (I0)
 
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
