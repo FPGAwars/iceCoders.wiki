@@ -37,8 +37,8 @@
       * [Encoder-8-3-Bus-neg](#encoder-8-3-bus-neg)  
       * [Example 6: Encoder 8-3-Bus-neg](#example-6-encoder-8-3-bus-neg-with-buttons-and-leds)  
 * [Binary Decoders](#binary-decoders)  
-  * [Decoders 2-1](#decoders-2-1)  
-    * [Standard Decoder-2-1](#standard-decoder-2-1)  
+  * [Decoders 1-2](#decoders-1-2)  
+    * [Standard Decoder-1-2](#standard-decoder-1-2)  
 
 # Introduction
 
@@ -393,15 +393,15 @@ Example of use of the 8-3 Encoder with active low inputs. Four external buttons 
 
 TODO...
 
-## Decoders 2-1
+## Decoders 1-2
 
-All the binary decoders are built from the basic **2-to-1 Decoder**, which in turn is built from **logic gates**. There are different flavours
+All the binary decoders are built from the basic **1-to-2 Decoder**, which in turn is built from **logic gates**. There are different flavours
 
-### Standard Decoder 2-1
+### Standard Decoder 1-2
 
 TODO
 
-The **basic 2-to-1 binary decoder** have one 1-bit input and two 1-bit outputs. The input correspond to a 1-bit number that we want to decode into the two output bits
+The **basic 1-to-2 binary decoder** have one 1-bit input and two 1-bit outputs. The input correspond to a 1-bit number that we want to decode into the two output bits
 
 ![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/decoder-1-2-01.png)
 
