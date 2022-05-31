@@ -43,6 +43,7 @@
       * [Implementation](#implementation-6)  
     * [Decoder-1-2-Bus](#decoder-1-2-bus)  
       * [Implementation](#implementation-7)  
+    * [Decoders-1-2 with Activo low outputs](#decoders-1-2-with-active-low-outputs)  
 
 # Introduction
 
