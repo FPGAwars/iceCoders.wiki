@@ -44,6 +44,7 @@
     * [Decoder-1-2-Bus](#decoder-1-2-bus)  
       * [Implementation](#implementation-7)  
     * [Decoders-1-2 with Active low outputs](#decoders-1-2-with-active-low-outputs)  
+      * [Decoder-1-2-Neg](#decoder-1-2-neg)
 
 # Introduction
 
@@ -467,7 +468,7 @@ There are **two kinds** of 1-2 decoders with active low outputs depending on how
 
 ![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/decoder-1-2-07.png)
 
-#### Decoder-2-1-neg
+#### Decoder-1-2-neg
 
 TODO
 
