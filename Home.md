@@ -437,6 +437,14 @@ This is the **verilog code**:
 assign {i1,i0} = 1 << y;
 ```
 
+### Decoder-1-2 Bus
+
+The **Decoder-1-2-bus** component is exactly the same as the Decoder-1-2, but both outputs, o0 and o1 are grouped into a Bus
+
+TODO:
+
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-2-1-05.png)
+
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
 
