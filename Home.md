@@ -46,6 +46,7 @@
     * [Decoders-1-2 with Active low outputs](#decoders-1-2-with-active-low-outputs)  
       * [Decoder-1-2-Neg](#decoder-1-2-neg)  
       * [Decoder-1-2-Bus-neg](#decoder-1-2-bus-neg)  
+      * [Example 8: Decoder 1-2-Bus-neg](#example-8-decoder-1-2-bus-neg-with-buttons-and-leds)  
 
 # Introduction
 
