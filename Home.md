@@ -401,20 +401,18 @@ All the binary decoders are built from the basic **2-to-1 Decoder**, which in tu
 
 TODO
 
-The **basic 2-to-1 binary decoder** have two 1-bit inputs and two 1-bit outputs. These inputs correspond to a 2-bit number that we want to encode into the **out** output (1-bit). The other output is **nz**. It is used to validate the output number. If nz is active, it means that there is a **valid encoded number** in **out**
+The **basic 2-to-1 binary decoder** have one 1-bit input and two 1-bit outputs. The input correspond to a 1-bit number that we want to decode into the two output bits
 
-![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-2-1-01.png)
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/decoder-1-2-01.png)
 
-The **binary codification** is as follows. It assumes that there is **only one active input** at anytime. If the input 1 is active, the data output is 1. On the contrary, if the input 0 is active, the data output is 0.  This is only valid if the nz ouptut is 1.  In case none of the inputs are active, nz is 0, meaning that there is no number to encode
+The **binary decodification** is shown on this table: 
 
-It can happen that **both inputs**, 0 and 1, are **active**. In that case, as the **input 1 has more priority than input 0**, the encoded number produced at the output is 1. This is the **truth table** of the Encoder 2-1:
+| Input  | Output 1 | Output 0 | Description |
+|--------|----------|----------|-------------|
+|   0    |    0     |     1    | Output 0 active |
+|   1    |    1     |     0    | Output 1 active |
 
-| Input 1 | Input 0 | out | nz | Description |
-|---------|---------|-----|----|-------------|
-|   0     |   0     |  0  |  0 | No inputs active |
-|   0     |   1     |  0  |  1 | Input 0 active  |
-|   1     |   0     |  1  |  1 | Input 1 active |
-|   1     |   1     |  1  |  1 | Input 1 active |
+Notice that there are always one output active
 
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
