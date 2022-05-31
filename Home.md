@@ -415,11 +415,31 @@ Notice that there are always one output active
 
 #### Example 7: Decoder-1-2 with button and LEDs
 
+This example is available on the `File/Examples/07-Decoder-1-2/Alhambra-II/07-Decoder-1-2-button-LED menu`. It is an example of manually testing a **1-to-2 Decoder** with one **button** and two **LEDs**, for the **Alhambra-II** ICE40 FPGA board. The LED1 and LED0 are the outputs. They show the decoded number
+
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/decoder-1-2-02.png)
+
+#### Implementation
+
 TODO
 
-This example is available on the `File/Examples/01-Encoder-2-1/Alhambra-II/01-Encoder-2-1-button-LED menu`. It is an example of manually testing a **2-to-1 encoder** with two **buttons** and two **LEDs**, for the **Alhambra-II** ICE40 FPGA board. The LED7 is the output. It shows the encoded number. The LED0 is the nz output. Only when this LED is on, the output is valid
+The **2-to-1 Encoder** is implemented from **logic gates**
 
-![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-2-1-02.png)
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-2-1-03.png)
+
+The **Encoder-2-1-verilog** is exactly the same than the **Encoder-2-1**, but implemented directly in **verilog**:
+
+
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-2-1-04.png)
+
+This is the **verilog code**:
+
+```verilog
+//-- 2-1 Encoder
+assign out = i1;
+
+assign nz = i1 | i0;
+```
 
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
