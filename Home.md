@@ -41,6 +41,7 @@
     * [Standard Decoder-1-2](#standard-decoder-1-2)  
       * [Example 7: Decoder-1-2 with button and LEDs](#example-7-decoder-1-2-with-button-and-leds)  
       * [Implementation](#implementation-6)  
+    * [Decoder-1-2-Bus](#decoder-1-2-bus)  
 
 # Introduction
 
