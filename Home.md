@@ -449,9 +449,7 @@ The **Decoder-1-2-bus** component is exactly the same as the Decoder-1-2, but bo
 
 The **Decoder-1-2-Bus** is implemented with a Decoder-1-2 and a 2-bits join block
 
-TODO
-
-![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-2-1-06.png)
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/decoder-1-2-06.png)
 
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
