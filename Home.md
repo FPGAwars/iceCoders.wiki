@@ -422,9 +422,9 @@ This example is available on the `File/Examples/07-Decoder-1-2/Alhambra-II/07-De
 
 #### Implementation
 
-TODO
+The **1-to-2 Decoder** is implemented from **logic gates**
 
-The **2-to-1 Encoder** is implemented from **logic gates**
+TODO
 
 ![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-2-1-03.png)
 
