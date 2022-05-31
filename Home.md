@@ -48,6 +48,7 @@
       * [Decoder-1-2-Bus-neg](#decoder-1-2-bus-neg)  
       * [Example 8: Decoder 1-2-Bus-neg](#example-8-decoder-1-2-bus-neg-with-buttons-and-leds)  
   * [Decoder 2-4](#decoder-2-4)  
+    * [Standard Decoder 2-4](#standard-decoder-2-4)  
 
 # Introduction
 
