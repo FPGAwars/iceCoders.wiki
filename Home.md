@@ -474,6 +474,14 @@ It is implemented with a 1-2 Decoder and two not gates connected to its outputs
 
 ![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/decoder-1-2-08.png)
 
+#### Decoder-1-2-Bus-neg
+
+It is implemented similarly, but using a 2-bits input NOT gate
+
+TODO
+
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-2-1-09.png)
+
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
 
