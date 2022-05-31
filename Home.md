@@ -509,6 +509,16 @@ The **binary decodification** is shown on this table:
 |  1 | 0  | 0  |  1 | 0  | 0  | Output 2 active |
 |  1 | 1  | 1  |  0 | 0  | 0  | Output 3 active | 
 
+#### Example 9: Decoder-2-4 with buttons and LEDs
+
+TODO
+
+This example is available on the `File/Examples/03-Encoder-2-4/Alhambra-II/03-Encoder-2-4-button-LEDs menu`. It is an example of manually testing a **4-to-2 encoder** with one **button** and three **LEDs**, for the **Alhambra-II** ICE40 FPGA board. The LED7 and LED6 are the outputs. They show the encoded number. The LED0 is the nz output. Only when this LED is on, the output is valid
+
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-4-2-02.png)
+
+The switch SW1 is used for shifting the "1" bit to the other flip-flips so that the following pattern is generated in the bits a3, a2, a1 and a0: `0000`, `0001`, `0010`, `0100` and `1000`. These are the 4-bit numbers to be encoded into 2-bits
+
 
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
