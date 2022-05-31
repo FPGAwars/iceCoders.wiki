@@ -467,6 +467,14 @@ There are **two kinds** of 1-2 decoders with active low outputs depending on how
 
 ![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/decoder-1-2-07.png)
 
+#### Decoder-2-1-neg
+
+TODO
+
+It is implemented with a 2-1 Enconder and two not gates connected to its inputs
+
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-2-1-08.png)
+
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
 
