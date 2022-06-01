@@ -620,11 +620,11 @@ This example is available on the `File/Examples/11-Decoder-3-8/Alhambra-II/11-De
 
 #### Implementation
 
+The **3-to-8 Decoder** is implemented from one **1-2 decoder**, one **2-4 decoders**, two **Ang gates** and two **split blocks**
+
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/decoder-3-8-03.png)
+
 TODO
-
-The **8-to-3 Encoder** is implemented from two **4-2 enconders**, one 2-bits **mux-2-1** and **logic gates**
-
-![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-8-3-03.png)
 
 The **Encoder-8-3-verilog** is exactly the same than the **Encoder-8-3**, but implemented directly in **verilog**:
 
