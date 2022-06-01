@@ -597,7 +597,7 @@ TODO
 
 The **basic 8-to-4 binary encoder** have eight 1-bit inputs and four 1-bit outputs. These inputs correspond to a 4-bit number that we want to encode into the **out** output (3-bits). The other output is **nz**. It is used to validate the output number. If nz is active, it means that there is a **valid encoded number** in **out**
 
-![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-8-3-01.png)
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/decoder-3-8-01.png)
 
 The **binary codification**, with priority is shown on this table: 
 
