@@ -55,6 +55,7 @@
       * [Implementation](#implementation-9)  
     * [Decoders-2-4 with active low outputs](#decoders-2-4-with-active-low-outputs)  
       * [Decoder 2-4-Neg](#decoder-2-4-neg)  
+      * [Decoder 2-4-Bus-neg](#decoder-2-4-bus-neg)  
 
 # Introduction
 
