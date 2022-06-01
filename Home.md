@@ -548,6 +548,25 @@ The **Decoder-2-4-Bus** is implemented with an Decoder-4-2 and a join block
 
 ![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/decoder-2-4-06.png)
 
+### Decoders 2-4 with active low outputs
+
+It is very common that the **outputs** of a binary decoder are **active low**. In these cases the **truth table** is as follows:
+
+TODO
+
+| Input 3 | Input 2 |Input 1 | Input 0 | out  | nz | Description |
+|---------|---------|--------|---------|------|----|-------------|
+|   1     |   1     |   1    |   1     |  00  |  0 | No inputs active |
+|   1     |   1     |   1    |   0     |  00  |  1 | Input 0 active  |
+|   1     |   1     |   0    |   x     |  01  |  1 | Input 1 active |
+|   1     |   0     |   x    |   x     |  10  |  1 | Input 2 active |
+|   0     |   x     |   x    |   x     |  11  |  1 | Input 3 active |
+
+Notice that the outputs have the same values. Only the inputs are negated with respect the original 4-2 encoder
+
+There are **two kinds** of 4-2 enconders with active low inputs depending on how we group the inputs: 4 wires or 4-bits Bus
+
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-2-1-07.png)
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
 
