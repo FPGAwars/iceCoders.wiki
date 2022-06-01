@@ -613,13 +613,49 @@ The **binary decodification** is shown on this table:
 
 #### Example 11: Decoder-3-8 with buttons and LEDs
 
+This example is available on the `File/Examples/11-Decoder-3-8/Alhambra-II/11-Decoder-3-8-button-LEDs menu`. It is an example of manually testing a **3-to-8 Decoder** with one **button** and eigth **LEDs**, for the **Alhambra-II** ICE40 FPGA board. The LEDs 0-7 are the outputs. They show the decoded
+
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/decoder-3-8-02.png)  
+
+#### Implementation
+
 TODO
 
-This example is available on the `File/Examples/05-Encoder-8-3/Alhambra-II/05-Encoder-8-3-button-LEDs menu`. It is an example of manually testing a **8-to-3 encoder** with one **button** and three **LEDs**, for the **Alhambra-II** ICE40 FPGA board. The LEDs 7,6 and 5 are the outputs. They show the encoded number. The LED0 is the nz output. Only when this LED is on, the output is valid
+The **8-to-3 Encoder** is implemented from two **4-2 enconders**, one 2-bits **mux-2-1** and **logic gates**
 
-![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-8-3-02.png)  
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-8-3-03.png)
 
-The switch SW1 is used for shifting the "1" bit to the other flip-flips so that the following pattern is generated in the bits a7-a0: `00000000`, `10000000`, `01000000`, `00100000`, `00001000`, `00000100`, `00000010`, `00000001`. These are the 8-bit numbers to be encoded into 3-bits
+The **Encoder-8-3-verilog** is exactly the same than the **Encoder-8-3**, but implemented directly in **verilog**:
+
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-8-3-04.png)
+
+This is the **verilog code**:
+
+```verilog
+//-- 8-3 Binary encoder with priority
+
+reg [2:0]out;
+wire [7:0]y = {i7,i6,i5,i4,i3, i2, i1, i0};
+
+always @*
+begin
+  casex(y)
+    8'b00000001: out = 3'b000;
+    8'b0000001x: out = 3'b001;
+    8'b000001xx: out = 3'b010;
+    8'b00001xxx: out = 3'b011;
+    8'b0001xxxx: out = 3'b100;
+    8'b001xxxxx: out = 3'b101;
+    8'b01xxxxxx: out = 3'b110;
+    8'b1xxxxxxx: out = 3'b111;
+    default: out = 3'b000;
+  endcase
+end
+
+assign {o2,o1,o0} = out;
+
+assign nz = |y;
+```
 
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
