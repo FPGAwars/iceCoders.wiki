@@ -567,11 +567,9 @@ There are **two kinds** of 2-4 deconders with active low outputs depending on ho
 
 #### Decoder-2-4-neg
 
-TODO
+It is implemented with a 2-4 Decoder and four not gates connected to its outputs
 
-It is implemented with a 4-2 Enconder and four not gates connected to its inputs
-
-![](https://raw.githubusercontent.com/FPGAwars/iceCoders/main/wiki/images/encoder-4-2-08.png)
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/decoder-2-4-08.png)
 
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
