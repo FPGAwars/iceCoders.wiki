@@ -593,27 +593,23 @@ The **3-to-8** Binary Decoder is built from **2-to-4** decoders, which in turn a
 
 ### Standard Decoder 3-8
 
-TODO
-
-The **basic 8-to-4 binary encoder** have eight 1-bit inputs and four 1-bit outputs. These inputs correspond to a 4-bit number that we want to encode into the **out** output (3-bits). The other output is **nz**. It is used to validate the output number. If nz is active, it means that there is a **valid encoded number** in **out**
+The **basic 3-to-8 binary decoder** have one 3-bits input and eight 1-bit outputs.  These outputs correspond to a 8-bit encoded number
 
 ![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/decoder-3-8-01.png)
 
-The **binary codification**, with priority is shown on this table: 
+The **binary decodification** is shown on this table: 
 
-| I7 | I6 | I5 | I4 | I3 | I2 | I1 | I0 | out | nz | Description |
-|----|----|----|----|----|----|----|----|-----|----|-------------|
-|  0 | 0  | 0  |  0 | 0  | 0  | 0  |  0 | 000 |  0 | No inputs active |
-|  0 | 0  | 0  |  0 | 0  | 0  | 0  |  1 | 000 |  1 | Input 0 active  |
-|  0 | 0  | 0  |  0 | 0  | 0  | 1  |  x | 001 |  1 | Input 1 active |
-|  0 | 0  | 0  |  0 | 0  | 1  | x  |  x | 010 |  1 | Input 2 active |
-|  0 | 0  | 0  |  0 | 1  | x  | x  |  x | 011 |  1 | Input 3 active |
-|  0 | 0  | 0  |  1 | x  | x  | x  |  x | 100 |  1 | Input 4 active |
-|  0 | 0  | 1  |  x | x  | x  | x  |  x | 101 |  1 | Input 5 active |
-|  0 | 1  | x  |  x | x  | x  | x  |  x | 110 |  1 | Input 6 active |
-|  1 | x  | x  |  x | x  | x  | x  |  x | 111 |  1 | Input 7 active |
+| Input | O7 | O6 | O5 | O4 | O3 | O2 | O1 | O0 | Description |
+|-------|----|----|----|----|----|----|----|----|-------------|
+| 000   | 0  |  0 | 0  |  0 |  0 |  0 | 0  | 1  | Output 0 active |
+| 001   | 0  |  0 | 0  |  0 |  0 |  0 | 1  | 0  | Output 1 active |
+| 010   | 0  |  0 | 0  |  0 |  0 |  1 | 0  | 0  | Output 2 active |
+| 011   | 0  |  0 | 0  |  0 |  1 |  0 | 0  | 0  | Output 3 active |
+| 100   | 0  |  0 | 0  | 1  |  0 |  0 | 0  | 0  | Output 4 active |
+| 101   | 0  |  0 | 1  | 0  |  0 |  0 | 0  | 0  | Output 5 active |
+| 110   | 0  |  1 | 0  | 0  |  0 |  0 | 0  | 0  | Output 6 active |
+| 111   | 1  |  0 | 0  | 0  |  0 |  0 | 0  | 0  | Output 7 active |
 
-The *x* means "Don't care". It does not matter the x value (0 or 1). The highest priority is for the most significant bit (I7). The lowest priority for the least significant bit (I0)
 
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
