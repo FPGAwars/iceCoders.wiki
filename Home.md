@@ -610,6 +610,15 @@ The **binary decodification** is shown on this table:
 | 110   | 0  |  1 | 0  | 0  |  0 |  0 | 0  | 0  | Output 6 active |
 | 111   | 1  |  0 | 0  | 0  |  0 |  0 | 0  | 0  | Output 7 active |
 
+#### Example 11: Decoder-3-8 with buttons and LEDs
+
+TODO
+
+This example is available on the `File/Examples/05-Encoder-8-3/Alhambra-II/05-Encoder-8-3-button-LEDs menu`. It is an example of manually testing a **8-to-3 encoder** with one **button** and three **LEDs**, for the **Alhambra-II** ICE40 FPGA board. The LEDs 7,6 and 5 are the outputs. They show the encoded number. The LED0 is the nz output. Only when this LED is on, the output is valid
+
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-8-3-02.png)  
+
+The switch SW1 is used for shifting the "1" bit to the other flip-flips so that the following pattern is generated in the bits a7-a0: `00000000`, `10000000`, `01000000`, `00100000`, `00001000`, `00000100`, `00000010`, `00000001`. These are the 8-bit numbers to be encoded into 3-bits
 
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
