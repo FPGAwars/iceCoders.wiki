@@ -539,10 +539,7 @@ assign {o3, o2, o1, o0} = 1 << y;
 
 The **Decoder-2-4-bus** component is exactly the same as the Decoder-2-4, but the output is a Bus instead of isolated wires
 
-
-TODO
-
-![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-4-2-05.png)
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/decoder-2-4-05.png)
 
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
