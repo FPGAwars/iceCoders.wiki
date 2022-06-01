@@ -649,6 +649,31 @@ The **Decoder-3-8-Bus** is implemented with a Decoder-3-8 and a join block
 
 ![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/decoder-3-8-06.png)
 
+### Decoder 3-8 with active low outputs
+
+TODO
+
+It is very common that the **inputs** to a binary encoder are **active low** (For example when connected to buttons through pull-up resistors). In these cases the **truth table** is as follows:
+
+|I7|I6|I5| I4 | I3 | I2 |I1 | I0 | out  | nz | Description |
+|--|--|--|----|----|---|----|----|----|----|-------------|
+|1 |1 |1 | 1  | 1  | 1 | 1  | 1  |000 |  0 | No inputs active |
+|1 |1 |1 | 1  | 1  | 1 | 1  | 0  |000 |  1 | Input 0 active  |
+|1 |1 |1 | 1  | 1  | 1 | 0  | x  |001 |  1 | Input 1 active |
+|1 |1 |1 | 1  | 1  | 0 | x  | x  |010 |  1 | Input 2 active |
+|1 |1 |1 | 1  | 0  | x | x  | x  |011 |  1 | Input 3 active |
+|1 |1 |1 | 0  | x  | x | x  | x  |100 |  1 | Input 4 active |
+|1 |1 |0 | x  | x  | x | x  | x  |101 |  1 | Input 5 active |
+|1 |0 |x | x  | x  | x | x  | x  |110 |  1 | Input 6 active |
+|0 |x |x |x   | x  | x | x  | x  |111 |  1 | Input 7 active |
+
+Notice that the outputs have the same values. Only the inputs are negated with respect the original 8-3 encoder
+
+There are **two kinds** of 8-3 enconders with active low inputs depending on how we group the inputs: 8 wires or 8-bits Bus
+
+
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-8-3-07.png)
+
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
 
