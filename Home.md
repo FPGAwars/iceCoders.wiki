@@ -505,11 +505,11 @@ The **basic 2-to-4 binary decoder** have one 2-bits input and four 1-bit outputs
 The **binary decodification** is shown on this table: 
 
 | Input| O3 | O2 | O1 | O0 | Description |
-|------|----|----|----|----|----|-------------|
-| 00   | 0  | 0  |  0 | 0  | 1  | Output 0 active |
-| 01   | 1  | 0  |  0 | 1  | 0  | Output 1 active |
-| 10   | 0  | 0  |  1 | 0  | 0  | Output 2 active |
-| 10   | 1  | 1  |  0 | 0  | 0  | Output 3 active | 
+|------|----|----|----|----|-------------|
+| 00   | 0  |  0 | 0  | 1  | Output 0 active |
+| 01   | 0  |  0 | 1  | 0  | Output 1 active |
+| 10   | 0  |  1 | 0  | 0  | Output 2 active |
+| 10   | 1  |  0 | 0  | 0  | Output 3 active | 
 
 #### Example 9: Decoder-2-4 with buttons and LEDs
 
