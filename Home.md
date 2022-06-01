@@ -576,9 +576,7 @@ It is implemented with a 2-4 Decoder and four not gates connected to its outputs
 
 It is implemented similarly, but using a 4-bits input NOT gate
 
-TODO
-
-![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-4-2-09.png)
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/decoder-2-4-09.png)
 
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
