@@ -624,38 +624,15 @@ The **3-to-8 Decoder** is implemented from one **1-2 decoder**, one **2-4 decode
 
 ![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/decoder-3-8-03.png)
 
-TODO
+The **Decoder-3-8-verilog** is exactly the same than the **Decoder-3-8**, but implemented directly in **verilog**:
 
-The **Encoder-8-3-verilog** is exactly the same than the **Encoder-8-3**, but implemented directly in **verilog**:
-
-![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-8-3-04.png)
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/decoder-3-8-04.png)
 
 This is the **verilog code**:
 
 ```verilog
-//-- 8-3 Binary encoder with priority
-
-reg [2:0]out;
-wire [7:0]y = {i7,i6,i5,i4,i3, i2, i1, i0};
-
-always @*
-begin
-  casex(y)
-    8'b00000001: out = 3'b000;
-    8'b0000001x: out = 3'b001;
-    8'b000001xx: out = 3'b010;
-    8'b00001xxx: out = 3'b011;
-    8'b0001xxxx: out = 3'b100;
-    8'b001xxxxx: out = 3'b101;
-    8'b01xxxxxx: out = 3'b110;
-    8'b1xxxxxxx: out = 3'b111;
-    default: out = 3'b000;
-  endcase
-end
-
-assign {o2,o1,o0} = out;
-
-assign nz = |y;
+//-- Decode 3-8
+assign {o7,o6,o5,o4,o3, o2, o1, o0} = 1 << y;
 ```
 
 -------
