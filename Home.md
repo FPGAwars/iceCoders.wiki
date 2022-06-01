@@ -512,14 +512,45 @@ The **binary decodification** is shown on this table:
 
 #### Example 9: Decoder-2-4 with buttons and LEDs
 
+This example is available on the `File/Examples/09-Decoder-2-4/Alhambra-II/09-Decoder-2-4-button-LEDs menu`. It is an example of manually testing a **2-to-4 Decoder** with two **buttons** and three **LEDs**, for the **Alhambra-II** ICE40 FPGA board. The LEDs 3-0 are the outputs. They show the decoded number
+
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/decoder-1-2-02.png)
+
+#### Implementation
+
 TODO
 
-This example is available on the `File/Examples/03-Encoder-2-4/Alhambra-II/03-Encoder-2-4-button-LEDs menu`. It is an example of manually testing a **4-to-2 encoder** with one **button** and three **LEDs**, for the **Alhambra-II** ICE40 FPGA board. The LED7 and LED6 are the outputs. They show the encoded number. The LED0 is the nz output. Only when this LED is on, the output is valid
+The **4-to-2 Encoder** is implemented from two **2-1 enconders**, one **mux-2-1** and **logic gates**
 
-![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-4-2-02.png)
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-4-2-03.png)
 
-The switch SW1 is used for shifting the "1" bit to the other flip-flips so that the following pattern is generated in the bits a3, a2, a1 and a0: `0000`, `0001`, `0010`, `0100` and `1000`. These are the 4-bit numbers to be encoded into 2-bits
+The **Encoder-4-2-verilog** is exactly the same than the **Encoder-4-2**, but implemented directly in **verilog**:
 
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-4-2-04.png)
+
+This is the **verilog code**:
+
+```verilog
+//-- 4-2 Binary encoder with priority
+
+reg [1:0]out;
+wire [3:0]y = {i3, i2, i1, i0};
+
+always @*
+begin
+  casex(y)
+    4'b0001: out = 2'b00;
+    4'b001x: out = 2'b01;
+    4'b01xx: out = 2'b10;
+    4'b1xxx: out = 2'b11;
+    default: out = 2'b00;
+  endcase
+end
+
+assign {o1,o0} = out;
+
+assign nz = |y;
+```
 
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
