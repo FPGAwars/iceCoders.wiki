@@ -519,13 +519,13 @@ This example is available on the `File/Examples/09-Decoder-2-4/Alhambra-II/09-De
 
 #### Implementation
 
+The **2-to-4 Decoder** is implemented from two **1-2 Decoders**, four **And gates** and one **Split block**
+
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/decoder-2-4-03.png)
+
+The **Decoder-2-4-verilog** is exactly the same than the **Decoder-2-4**, but implemented directly in **verilog**:
+
 TODO
-
-The **4-to-2 Encoder** is implemented from two **2-1 enconders**, one **mux-2-1** and **logic gates**
-
-![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-4-2-03.png)
-
-The **Encoder-4-2-verilog** is exactly the same than the **Encoder-4-2**, but implemented directly in **verilog**:
 
 ![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-4-2-04.png)
 
