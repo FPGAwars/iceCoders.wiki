@@ -585,6 +585,10 @@ Example of use of the 2-4 Decoder with active low outputs
 
 ![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/decoder-2-4-10.png)
 
+## Decoder 3-8
+
+The **3-to-8** Binary Decoder is built from **2-to-4** decoders, which in turn are built from **logic gates**. There are different flavours
+
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
 
