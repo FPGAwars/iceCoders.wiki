@@ -635,6 +635,14 @@ This is the **verilog code**:
 assign {o7,o6,o5,o4,o3, o2, o1, o0} = 1 << y;
 ```
 
+### Decoder-3-8 Bus
+
+The **Decoder-3-8-bus** component is exactly the same as the Decoder-3-8, but both the input number and the output encoded number are Buses instead of isolated wires
+
+TODO
+
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-8-3-05.png)
+
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
 
