@@ -498,24 +498,24 @@ The **2-to-4** Binary decoder is built from **1-to-2** decoders, which in turn a
 
 ### Standard Decoder 2-4
 
-The **basic 2-to-4 binary decoder** have two 1-bit inputs and four 1-bit outputs. These outputs correspond to a 4-bit encoded number
+The **basic 2-to-4 binary decoder** have one 2-bits input and four 1-bit outputs. These outputs correspond to a 4-bit encoded number
 
 ![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/decoder-2-4-01.png)
 
 The **binary decodification** is shown on this table: 
 
-| I1 | I0 | O3 | O2 | O1 | O0 | Description |
-|----|----|----|----|----|----|-------------|
-|  0 | 0  | 0  |  0 | 0  | 1  | Output 0 active |
-|  0 | 1  | 0  |  0 | 1  | 0  | Output 1 active |
-|  1 | 0  | 0  |  1 | 0  | 0  | Output 2 active |
-|  1 | 1  | 1  |  0 | 0  | 0  | Output 3 active | 
+| Input| O3 | O2 | O1 | O0 | Description |
+|------|----|----|----|----|----|-------------|
+| 00   | 0  | 0  |  0 | 0  | 1  | Output 0 active |
+| 01   | 1  | 0  |  0 | 1  | 0  | Output 1 active |
+| 10   | 0  | 0  |  1 | 0  | 0  | Output 2 active |
+| 10   | 1  | 1  |  0 | 0  | 0  | Output 3 active | 
 
 #### Example 9: Decoder-2-4 with buttons and LEDs
 
 This example is available on the `File/Examples/09-Decoder-2-4/Alhambra-II/09-Decoder-2-4-button-LEDs menu`. It is an example of manually testing a **2-to-4 Decoder** with two **buttons** and three **LEDs**, for the **Alhambra-II** ICE40 FPGA board. The LEDs 3-0 are the outputs. They show the decoded number
 
-![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/decoder-1-2-02.png)
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/decoder-2-4-02.png)
 
 #### Implementation
 
