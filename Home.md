@@ -537,7 +537,7 @@ assign {o3, o2, o1, o0} = 1 << y;
 
 ### Decoder-2-4 Bus
 
-The **Decoder-2-4-bus** component is exactly the same as the Decoder-2-4, but output decoded number is a Bus instead of isolated wires
+The **Decoder-2-4-bus** component is exactly the same as the Decoder-2-4, but the output is a Bus instead of isolated wires
 
 
 TODO
