@@ -445,7 +445,7 @@ This is the **verilog code**:
 
 ```verilog
 //-- 1-2 Decoder
-assign {i1,i0} = 1 << y;
+assign {01,00} = 1 << y;
 ```
 
 ### Decoder-1-2 Bus
