@@ -61,6 +61,7 @@
     * [Standard Decoder-3-8](#standard-decoder-3-8)  
       * [Example 11: Decoder 3-8 with buttons and LEDs](#example-11-decoder-3-8-with-buttons-and-leds)  
       * [Implementation](#implementation-10)  
+    * [Decoder-3-8 Bus](#decoder-3-8-bus)  
 
 # Introduction
 
