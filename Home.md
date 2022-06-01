@@ -645,11 +645,9 @@ The **Decoder-3-8-bus** component is exactly the same as the Decoder-3-8, but bo
 
 #### Implementation
 
-TODO
+The **Decoder-3-8-Bus** is implemented with a Decoder-3-8 and a join block 
 
-The **Encoder-8-3-Bus** is implemented with an split block connected to an Encoder-8-3. Its outputs are joined into a Bus
-
-![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-8-3-06.png)
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/decoder-3-8-06.png)
 
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
