@@ -544,11 +544,9 @@ The **Decoder-2-4-bus** component is exactly the same as the Decoder-2-4, but th
 
 #### Implementation
 
-TODO
+The **Decoder-2-4-Bus** is implemented with an Decoder-4-2 and a join block
 
-The **Encoder-4-2-Bus** is implemented with an split block connected to an Encoder-4-2
-
-![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-4-2-06.png)
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/decoder-2-4-06.png)
 
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
