@@ -188,7 +188,7 @@ The *x* means "Don't care". It does not matter the x value (0 or 1). The highest
 
 #### Example 3: Encoder-4-2 with buttons and LEDs
 
-This example is available on the `File/Examples/03-Encoder-2-4/Alhambra-II/03-Encoder-2-4-button-LEDs menu`. It is an example of manually testing a **4-to-2 encoder** with one **button** and three **LEDs**, for the **Alhambra-II** ICE40 FPGA board. The LED7 and LED6 are the outputs. They show the encoded number. The LED0 is the nz output. Only when this LED is on, the output is valid
+This example is available on the `File/Examples/03-Encoder-4-2/Alhambra-II/03-Encoder-2-4-button-LEDs menu`. It is an example of manually testing a **4-to-2 encoder** with one **button** and three **LEDs**, for the **Alhambra-II** ICE40 FPGA board. The LED7 and LED6 are the outputs. They show the encoded number. The LED0 is the nz output. Only when this LED is on, the output is valid
 
 ![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-4-2-02.png)
 
@@ -533,6 +533,15 @@ This is the **verilog code**:
 //-- Decode 2-4
 assign {o3, o2, o1, o0} = 1 << y;
 ```
+
+### Decoder-2-4 Bus
+
+The **Decoder-2-4-bus** component is exactly the same as the Decoder-2-4, but output decoded number is a Bus instead of isolated wires
+
+
+TODO
+
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-4-2-05.png)
 
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
