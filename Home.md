@@ -52,6 +52,7 @@
       * [Example 9: Decoder 2-4 with buttons and LEDs](#example-9-decoder-2-4-with-buttons-and-leds)  
       * [Implementation](#implementation-8)  
     * [Decoder 2-4 Bus](#decoder-2-4-bus)  
+      * [Implementation](#implementation-9)  
 
 # Introduction
 
