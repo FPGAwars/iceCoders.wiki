@@ -672,11 +672,9 @@ There are **two kinds** of 3-8 decoders with active low outputs depending on how
 
 #### Decoder-3-8-neg
 
-TODO
+It is implemented with a 3-8 Decoder and eight not gates connected to its outputs
 
-It is implemented with a 8-3 Enconder and eight not gates connected to its inputs
-
-![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-8-3-08.png)
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/decoder-3-8-07.png)
 
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
