@@ -681,9 +681,7 @@ It is implemented with a 3-8 Decoder and eight not gates connected to its output
 
 It is implemented similarly, but using an 8-bits input NOT gate
 
-TODO
-
-![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-8-3-09.png)
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/decoder-3-8-09.png)
 
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
