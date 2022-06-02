@@ -683,6 +683,14 @@ It is implemented similarly, but using an 8-bits input NOT gate
 
 ![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/decoder-3-8-09.png)
 
+#### Example 12: Decoder-3-8-Bus-neg with buttons and LEDs
+
+Example of use of the 3-8 Decoder with active low outputs
+
+TODO
+
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-8-3-10.png)
+
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
 
