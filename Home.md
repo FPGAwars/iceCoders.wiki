@@ -667,9 +667,7 @@ It is very common that the **outputs** of a binary decoder are **active low**. I
 
 There are **two kinds** of 3-8 decoders with active low outputs depending on how we group the outputs: 8 wires or 8-bits Bus
 
-TODO
-
-![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-8-3-07.png)
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/decoder-3-8-07.png)
 
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
