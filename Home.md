@@ -65,6 +65,7 @@
       * [Implementation](#implementation-11)  
     * [Decoder-3-8 with active low outputs](#decoder-3-8-with-active-low-outputs)  
       * [Decoder-3-8-neg](#decoder-3-8-neg)  
+      * [Decoder-3-8-bus-neg](#decoder-3-8-bus-neg)  
 
 # Introduction
 
