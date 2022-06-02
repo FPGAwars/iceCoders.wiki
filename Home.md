@@ -66,6 +66,7 @@
     * [Decoder-3-8 with active low outputs](#decoder-3-8-with-active-low-outputs)  
       * [Decoder-3-8-neg](#decoder-3-8-neg)  
       * [Decoder-3-8-bus-neg](#decoder-3-8-bus-neg)  
+      * [Example 12: Decoder 3-8-Bus-neg with buttons and LEDs](#example-12-decoder-3-8-bus-neg-with-buttons-and-leds)  
 
 # Introduction
 
