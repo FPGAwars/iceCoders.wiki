@@ -652,26 +652,22 @@ The **Decoder-3-8-Bus** is implemented with a Decoder-3-8 and a join block
 
 ### Decoder 3-8 with active low outputs
 
+It is very common that the **outputs** of a binary decoder are **active low**. In these cases the **truth table** is as follows:
+
+| Input  | o7 | o6 | o5 | o4 | o3 | o2 | o1 | o0 | Description |
+|--------|----|----|----|----|----|----|----|----|-------------|
+|  000   | 1  |  1 |  1 |  1 | 1  |  1 | 1  | 0  | Output 0 active |
+|  001   | 1  |  1 |  1 |  1 | 1  |  1 | 0  | 1  | Output 1 active |
+|  010   | 1  |  1 |  1 |  1 | 1  |  0 | 1  | 1  | Output 2 active |
+|  011   | 1  |  1 |  1 |  1 | 0  |  1 | 1  | 1  | Output 3 active |
+|  100   | 1  |  1 |  1 |  0 | 1  |  1 | 1  | 1  | Output 4 active |
+|  101   | 1  |  1 |  0 |  1 | 1  |  1 | 1  | 1  | Output 5 active |
+|  110   | 1  |  0 |  1 |  1 | 1  |  1 | 1  | 1  | Output 6 active |
+|  111   | 0  |  1 |  1 |  1 | 1  |  1 | 1  | 1  | Output 7 active |
+
+There are **two kinds** of 3-8 decoders with active low outputs depending on how we group the outputs: 8 wires or 8-bits Bus
+
 TODO
-
-It is very common that the **inputs** to a binary encoder are **active low** (For example when connected to buttons through pull-up resistors). In these cases the **truth table** is as follows:
-
-|I7|I6|I5| I4 | I3 | I2 |I1 | I0 | out  | nz | Description |
-|--|--|--|----|----|---|----|----|----|----|-------------|
-|1 |1 |1 | 1  | 1  | 1 | 1  | 1  |000 |  0 | No inputs active |
-|1 |1 |1 | 1  | 1  | 1 | 1  | 0  |000 |  1 | Input 0 active  |
-|1 |1 |1 | 1  | 1  | 1 | 0  | x  |001 |  1 | Input 1 active |
-|1 |1 |1 | 1  | 1  | 0 | x  | x  |010 |  1 | Input 2 active |
-|1 |1 |1 | 1  | 0  | x | x  | x  |011 |  1 | Input 3 active |
-|1 |1 |1 | 0  | x  | x | x  | x  |100 |  1 | Input 4 active |
-|1 |1 |0 | x  | x  | x | x  | x  |101 |  1 | Input 5 active |
-|1 |0 |x | x  | x  | x | x  | x  |110 |  1 | Input 6 active |
-|0 |x |x |x   | x  | x | x  | x  |111 |  1 | Input 7 active |
-
-Notice that the outputs have the same values. Only the inputs are negated with respect the original 8-3 encoder
-
-There are **two kinds** of 8-3 enconders with active low inputs depending on how we group the inputs: 8 wires or 8-bits Bus
-
 
 ![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/encoder-8-3-07.png)
 
