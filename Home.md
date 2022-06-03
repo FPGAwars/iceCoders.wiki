@@ -698,9 +698,7 @@ Example of use of the 3-8 Decoder with active low outputs
 
 The collection can be translated to any language. Any translation is very welcome!! 😀️ If you want to **translate** it to your **native languaje** please **follow these instructions**: [Translating the collection into your language](https://github.com/FPGAwars/iceK/wiki/Translating-the-collection-into-your-language). This instructions are for the **iceK** collection, but the translation procedure is the same for any other collection
 
-TODO
-
-![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/translation2-01.png)
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/translation-01.png)
 
 # Organization of the collection
 
@@ -719,6 +717,8 @@ The **Organization of this collections** is exactly the same than all the other 
 This is the **Index** file:
 
 * **00-Index.ice**:
+
+TODO
 
 ![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/index-01.png)
 
