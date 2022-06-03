@@ -84,7 +84,7 @@ Find **information about collections** and **how to install** them on this link:
 
 # Binary Encoders
 
-TODO...
+The main binary Encoders are **2-to-1**, **4-to-2** and **8-to-3**. There are different flavours for all of them: **Standard**, **Bus** and **active low inputs**
 
 ## Encoder 2-1
 
