@@ -419,7 +419,7 @@ Example of use of the 8-3 Encoder with active low inputs. Four external buttons 
 
 # Binary Decoders
 
-TODO...
+The main binary Decoders are **1-to-2**, **2-to-4** and **3-to-8**. There are different flavours for all of them: **Standard**, **Bus** and **active low outputs**
 
 ## Decoders 1-2
 
