@@ -718,9 +718,7 @@ This is the **Index** file:
 
 * **00-Index.ice**:
 
-TODO
-
-![](https://github.com/FPGAwars/iceMux/raw/main/wiki/images/index-01.png)
+![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/images/translation-01.png)
 
 # Contributing to the collection
 
@@ -734,7 +732,7 @@ You can contribute in different manners:
 
 These are the **steps to follow** for contributing:
 
-1. Fork the **icemux** repo into your github account
+1. Fork the **iceCoders** repo into your github account
 2. Clone it to your computer
 3. Install the collection as an external collection, so that you can access it from icestudio (See: [Other uses: External collection](https://github.com/FPGAwars/iceK/wiki#other-uses-external-collections))
 4. Create your own block 
@@ -746,7 +744,7 @@ These are the **steps to follow** for contributing:
 
 * **The main language is English**: Create all your blocks and examples in English (the English text should be inside de .ice files). Then translate it to your local language (if you like), following the instructions mentioned here: [Translating the collection into your language](https://github.com/FPGAwars/iceK/wiki/Translating-the-collection-into-your-language)  
 
-* The **icemux** collection is ONLY FOR MULTIPLEXERS/DEMULTIPLEXERS. If you want to contribute with other type of blocks, do it in its corresponding collection (iceK, iceGates, iceRegs, iceFF....)
+* The **iceCoders** collection is ONLY FOR BINARY ENCODERS/DECODERS. If you want to contribute with other type of blocks, do it in its corresponding collection (iceK, iceGates, iceRegs, iceFF....)
 
 -------
 [![](https://github.com/FPGAwars/iceCoders/raw/main/wiki/Logo/iceCoders-banner.png)](https://fpgawars.github.io/)
